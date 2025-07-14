@@ -11,7 +11,7 @@
 
 - 🌱 &nbsp;I’m aiming to become a **Full Stack JS Web Developer**
 
-- :book: &nbsp;Tech, stacks and courses I will focus on next: _Harvard CS50_, _Node_, _Typescript_, _Express_, _MongoDB_, _GCP_, _UX Google certification_, _React Native_, _Flutter_
+- :book: &nbsp;Tech, stacks and courses I will focus on next: _Harvard CS50_, _GCP_, _UX Google certification_, _React Native_
 
 - 🔨 I made a Chrome Extension! It's called **BackTab**, to help you cycle back and forward through your last 10 active tabs, you can download it [here](https://chrome.google.com/webstore/detail/backtab/llmkobjeihbjhjembednoaphiocminap)
 
